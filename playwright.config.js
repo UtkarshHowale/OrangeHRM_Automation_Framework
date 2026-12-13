@@ -7,7 +7,7 @@ const env = process.env.ENV || 'STAGE';
 
 // Load environment-specific variables from the respective .env file.
 dotenv.config({
-  path: `./${env}.env`
+  path: process.env.ENV_FILE || `./${env}.env`
 });
 
 export default defineConfig({
